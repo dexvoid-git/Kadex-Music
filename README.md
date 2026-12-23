@@ -3,50 +3,52 @@
 </p><h1 align="center">Kadex Music</h1><p align="center">
   <strong>Your Expressive Local Player.</strong>
 </p><p align="center">
-  A modern Android music player combining local playback, online streaming, intelligent library management, and extensive personalization.
+  A modern Android music player combining local playback, online music integration, intelligent library management, and extensive personalization.
 </p><p align="center">
   Built with <strong>Kotlin</strong>, <strong>Jetpack Compose</strong>, and <strong>Material 3 Expressive</strong>.
 </p><p align="center">
-  <img src="https://img.shields.io/badge/Kotlin-2.x-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-UI-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
-  <img src="https://img.shields.io/badge/Material%203-Expressive-6750A4" alt="Material 3">
-  <img src="https://img.shields.io/badge/Android-Native-3DDC84?logo=android&logoColor=white" alt="Android">
-  <img src="https://img.shields.io/badge/Status-Active%20Development-success" alt="Status">
+  <img src="https://img.shields.io/badge/Kotlin-2.x-7F52FF?logo=kotlin&logoColor=white">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-UI-4285F4?logo=jetpackcompose&logoColor=white">
+  <img src="https://img.shields.io/badge/Material%203-Expressive-6750A4">
+  <img src="https://img.shields.io/badge/Android-Native-3DDC84?logo=android&logoColor=white">
+  <img src="https://img.shields.io/badge/Status-Alpha%20Development-orange">
 </p><p align="center">
   <a href="#about">About</a> •
   <a href="#features">Features</a> •
   <a href="#online-integration">Online Integration</a> •
+  <a href="#privacy">Privacy</a> •
+  <a href="#performance--architecture">Performance</a> •
   <a href="#screenshots">Screenshots</a> •
   <a href="#technology">Technology</a> •
   <a href="#acknowledgements">Acknowledgements</a> •
-  <a href="#development">Development</a> •
-  <a href="#project-status">Status</a> •
-  <a href="#license">License</a>
+  <a href="#development">Development</a>
 </p>---
 
-# About
+About
 
 Kadex Music is an expressive Android music player designed to bring local music and online music services together in one application.
 
-Originally developed as a local music player, Kadex has evolved into a more comprehensive music experience, combining offline playback, online streaming, library synchronization, lyrics, music videos, and extensive interface customization.
+Originally developed as a local music player, Kadex has evolved into a more comprehensive music experience, combining offline playback, online streaming, library management, playlists, synchronized lyrics, music videos, listening statistics, and extensive interface customization.
 
-The project focuses on providing a seamless experience between local and online music while maintaining performance, flexibility, and a distinctive visual identity.
+The project focuses on providing a cohesive experience between local and online music while maintaining performance, flexibility, and a distinctive visual identity.
 
 One player. Two music experiences.
 
 ---
 
-# Features
+Features
 
 🎵 Music Library
 
 - Local music discovery and organization.
 - Online music library integration.
-- Artists, Albums, and Songs browsing.
+- Dedicated Artists, Albums, and Songs browsing.
 - Album artwork support.
 - Progressive content loading.
 - Separate online and offline library management.
-- Organized search results.
+- Dedicated Library and Search screens in Kadex UI.
+- Playlist browsing with exclusive layouts.
+- Search suggestions and local search history.
 
 🎧 Music Player
 
@@ -56,90 +58,230 @@ One player. Two music experiences.
 - Background playback.
 - System media controls.
 - Crossfade effects.
+- Playback speed control.
+- Sleep Timer.
+- Smooth playback transitions.
 - Internal equalizer.
 - Dynamic player appearance based on album artwork.
+- Customizable thumbnail shapes.
+- Animated thumbnail transformations.
+- Integrated music video playback.
+- Fullscreen video support.
+- Multiple artist support.
 
-☁️ Cloud Integration
+☁️ Online Integration
 
 - YouTube Music account integration.
 - Online music streaming.
+- Guest online mode without Google account sign-in.
 - Account-based music data access.
-- Synchronized playlists and liked songs.
+- Online playlists and liked songs.
+- Artist and album discovery.
+- Online search and music recommendations.
+- Music video availability.
 - Online and offline playback management.
-- Dedicated online library experience.
-- Streaming queue integration.
+
+📂 Playlists
+
+- Local playlist creation and management.
+- Online playlist integration.
+- Guest online playlists.
+- YouTube Music account playlists.
+- Local playlist import and export.
+- Custom playlist cover images.
+- Add and remove tracks.
+- Playlist playback.
+- Automatically generated playlists.
+- Local favorites and online liked songs management.
 
 📝 Lyrics
 
 - Online lyrics providers.
 - Local ".lrc" support.
 - Offline lyrics loading.
-- Syllable-based animations.
+- TTML and Apple-style syllable support.
+- Progressive word-by-word animations when syllable data is available.
+- Simulated syllable animations when only line timing is available.
+- Full and Low visual modes.
 - Lyrics personalization.
-- Multiple formats and presentation options.
-- Quick Menu integration.
-- Application-language support.
+- Aurora theme with animated constellation background.
+- Subtle blur and visual effects.
+- Lyrics provider selection.
+- Current-line translation.
 
 🎬 Music Videos
 
 - Music video playback within Kadex.
 - Video availability based on the currently playing track.
-- Support for official or relevant alternative videos when available.
+- Official or relevant alternative videos when available.
 - Integrated video playback controls.
-- On-demand initialization to reduce unnecessary resource consumption.
+- Fullscreen playback.
+- Animated thumbnail transformation.
+- On-demand video initialization to reduce unnecessary resource consumption.
 
 🔎 Online Search
 
-Dedicated search categories for:
+Dedicated search categories:
 
 - Artists: More accurate artist results.
 - Music: Music tracks only.
 - Videos: Music videos only.
 
-Music and Video categories display their five most popular results by default, with an Expand option to browse additional results.
+Additional functionality:
 
-📂 Playlists
+- Combined music and video search results.
+- Matching video discovery for the currently playing track.
+- Automatic fallback to the music thumbnail when no suitable video is found.
+- Local search history.
+- Up to 20 recent searches.
+- Search suggestions.
+- Dedicated Search interface in Kadex UI.
 
-- Local playlist creation and management.
-- Online playlist integration.
-- YouTube Music playlist synchronization.
-- Add and remove tracks.
-- Playlist playback.
-- Local favorites and online liked songs management.
+🏠 Home & Feed Customization
 
-🎨 Interface & Personalization
+- Personalized Home experience.
+- Favorite artist selection without requiring account sign-in.
+- Feed recommendations based on selected artists.
+- Hero Banner carousel.
+- Organized Videos, Albums, Playlists, and Artists sections.
+- Customizable Home layout.
+- Customizable floating navigation bar.
 
-- Material 3 Expressive design.
-- Dynamic and adaptive colors.
-- Album artwork-based gradients.
-- Real in-app blur effects.
-- Dark and Light themes.
-- Solid themes with Dynamic Colors disabled.
-- Smooth animations and transitions.
-- Alternative player designs.
-- Custom application fonts.
-- Seekbar customization.
-- Text and interface personalization.
+👤 Account Center
 
-⚙️ Setup & Updates
+Kadex combines local and online music management into a unified experience.
 
-- Redesigned initial setup experience.
-- Language selection.
-- Welcome and permissions screens.
-- What's New information.
-- Online / Offline mode selection.
-- Integrated update checking.
-- In-app APK downloading.
-- Manual installation permission handling.
-- Automatic cleanup of downloaded update packages after opening the installer.
+Supported profiles:
+
+- Google Account: Online account-based music data.
+- Guest Account: Online functionality without Google account sign-in.
+- Local / Offline: Local music management without an online account.
+
+Additional features:
+
+- Account Center.
+- Listening history.
+- Favorite tracks.
+- Automatically generated playlists.
+- Profile-specific music data.
+- Dedicated account interface.
+- Encrypted stored accounts.
+- Optional account remembering.
+- One-tap account restoration during startup.
+
+Stored account information is encrypted and remains exclusively on the user's device.
+
+📊 Listening Statistics
+
+Kadex includes a local listening statistics system that tracks activity independently for each profile.
+
+Available statistics:
+
+- Total songs played.
+- Consecutive usage days (Listening Streak).
+- Accumulated listening time.
+- Daily listening activity throughout the week.
+- Most played song.
+- Most played artist.
+
+Statistics are maintained separately for Google, Guest, and Local profiles.
+
+⚙️ Technical Information
+
+Kadex displays technical information about the installed application and the device's supported architectures.
+
+Information includes:
+
+- Installed package variant.
+- Running architecture.
+- Processor identification.
+- CPU core count.
+- Supported device ABIs.
+- Architectures bundled in the installed package.
+- Recommended APK variant.
+
+Supported package variants include ARMv8a, ARMv7a, and Universal builds.
+
+This feature helps users understand their current installation and identify a more suitable package when applicable.
 
 ---
 
-# Online Integration
+Privacy
 
-Kadex Music uses an external YouTube Music integration to provide access to online music functionality.
+Your data belongs to you.
 
-This integration enables features such as:
+Kadex Music does not collect personal user data, operate its own cloud service, or send locally managed personal activity to external Kadex servers.
+
+Information managed by Kadex, including:
+
+- Accounts and profile information.
+- Listening statistics and activity.
+- Search history.
+- Playlists and local preferences.
+
+is stored locally on your device.
+
+Encrypted Account Storage
+
+If you choose to remember an account, its stored information is encrypted and retained exclusively on your device.
+
+No Kadex cloud service is involved in account storage or management.
+
+YouTube Music Integration
+
+When you connect your YouTube Music account, authentication and related online activity are handled through YouTube Music and its official services, according to its own privacy practices.
+
+No Kadex cloud. No centralized user database. No collection of your listening history.
+
+---
+
+Performance & Architecture
+
+Performance is an important part of Kadex Music's development.
+
+Current optimization approaches include:
+
+- Progressive content loading.
+- On-demand initialization of music video playback.
+- Cache-based media preloading.
+- Separate handling of online and offline content.
+- Architecture-specific APK distribution.
+- Reduced unnecessary resource consumption.
+- Improved download and metadata handling.
+- Resource and application size optimization.
+
+APK Sizes
+
+Variant| APK Size
+Universal| 7.67 MB
+ARMv8a| 7.65 MB
+ARMv7a| 7.67 MB
+
+These are approximate compiled APK sizes and may vary slightly between builds.
+
+RAM Consumption
+
+Usage scenario| Observed average
+Streaming + Video playback| ~150 MB
+
+This is an observed development measurement, not an official benchmark or guaranteed value across all devices. Actual memory consumption depends on hardware, Android version, playback conditions, and system background processes.
+
+APK Variants
+
+Variant| Architecture
+ARMv8a| 64-bit ARM
+ARMv7a| 32-bit ARM
+Universal| Multiple supported architectures
+
+Architecture-specific packages avoid including unnecessary libraries, while Universal provides broader compatibility.
+
+---
+
+Online Integration
+
+Kadex Music uses an external YouTube Music integration to provide online music functionality.
+
+This integration enables:
 
 - Account connection.
 - Online music browsing.
@@ -155,36 +297,7 @@ Note: Kadex Music is an independent project and is not affiliated with, endorsed
 
 ---
 
-# Performance & Optimization
-
-Performance is an important part of Kadex Music's development.
-
-Current optimization approaches include:
-
-- Progressive loading to prevent unnecessary resource consumption.
-- On-demand initialization of music video playback.
-- Cache-based media preloading.
-- Separate handling of online and offline content.
-- Architecture and resource management improvements.
-
-Current development measurements
-
-Metric| Approximate value
-Universal APK| 66 MB
-ARM64 APK| 49 MB
-ARMv7 APK| 47 MB
-Installed universal application| 173 MB
-Initial user data| 56 MB
-Initial cache| 1 MB
-Typical RAM usage during streaming| 160 MB
-
-These values are development measurements and may vary depending on device architecture, Android version, playback conditions, and downloaded content.
-
-Storage consumption may increase as the user downloads music or additional resources.
-
----
-
-# Screenshots
+Screenshots
 
 <p align="center">
   <img src="screenshots/home.png" alt="Kadex Home" width="45%">
@@ -196,7 +309,7 @@ Storage consumption may increase as the user downloads music or additional resou
   <em>Home • Library • Player • Lyrics • Settings</em>
 </p>---
 
-## Technology
+Technology
 
 Technology| Purpose
 Kotlin| Main programming language
@@ -205,11 +318,12 @@ Material 3 Expressive| Design system
 AndroidX| Android components
 MediaStore| Local music discovery
 Android Media APIs| Media playback
-YouTube Music integration| Online music functionality
+NewPipe Extractor| Media extraction and metadata
+InnerTube| Online service integration
 
 ---
 
-## Design Philosophy
+Design Philosophy
 
 Kadex Music follows four core principles:
 
@@ -222,23 +336,21 @@ The goal is not simply to create another music player, but to provide a complete
 
 ---
 
-## Acknowledgements & Dependencies
+Acknowledgements
 
-Kadex Music builds upon the work of several open-source projects and independent developers.
+Kadex Music builds upon the work of open-source projects, independent developers, and creative inspiration.
 
-Special thanks to the following projects and their contributors for their work, tools, libraries, and inspiration:
+Special thanks to:
 
-- "Team NewPipe" (https://github.com/teamnewpipe/) — For their contributions to the NewPipe extractor.
-- "JunkFood02" (https://github.com/junkfood02/) — For their YTDLP fork.
-- "Soundly by jonysc12" (https://github.com/jonysc12/Soundly) — For their work and contribution to the Android music scanner (local) ecosystem.
-
-Their work has helped support the development and evolution of Kadex Music.
+- Team NewPipe — For their work on NewPipe Extractor and open-source media extraction.
+- Soundly by jonysc12 — For their work and contribution to the floating navigation bar design.
+- Mochy Music by realidkroo — For inspiring the Kadex Home UI design and contributing to the visual direction of Kadex.
 
 Respect and credit belong to the original authors and contributors.
 
 ---
 
-## Development
+Development
 
 Kadex Music is developed using a mobile-first Android development workflow.
 
@@ -250,19 +362,25 @@ From interface design to feature implementation, Kadex continues to evolve throu
   <strong>Designed on a phone. Built from scratch.</strong>
 </p>---
 
-## Project Status
+Project Status
 
-Kadex Music is currently under active development.
+Kadex Music is currently in Alpha development.
 
-The project has evolved significantly from its original local-player concept, and new features, improvements, and optimizations are continuously being implemented.
+The project has evolved significantly from its original local-player concept, introducing online integration, account management, redesigned interfaces, advanced lyrics, playlists, listening statistics, and architecture-aware package management.
 
-Some functionality may still be experimental or subject to change.
+Development priorities include:
 
-The priority is to consolidate the existing features, improve stability, and deliver a reliable and complete music experience.
+- Refining existing features.
+- Fixing known issues.
+- Improving application stability.
+- Optimizing performance.
+- Maintaining consistency across supported profiles and devices.
+
+New features and improvements will continue to be introduced as development progresses.
 
 ---
 
-## License
+License
 
 Closed-source software.
 
@@ -278,11 +396,12 @@ All rights reserved.
 
 ---
 
-# Developer
+Developer
 
 <p align="center">
   <strong>Korvex</strong><br>
-  <a href="https://github.com/dexvoid-git">@dexvoid-git</a>
+  <a href="https://github.com/dexvoid-git">GitHub</a> •
+  <a href="https://t.me/kadexmusic_git">Telegram</a>
 </p><p align="center">
   <em>Creating, experimenting, and building something expressive.</em>
 </p><p align="center">
