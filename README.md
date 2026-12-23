@@ -24,7 +24,7 @@
   <a href="#development">Development</a>
 </p>---
 
-About
+## About
 
 Kadex Music is an expressive Android music player designed to bring local music and online music services together in one application.
 
@@ -36,7 +36,7 @@ One player. Two music experiences.
 
 ---
 
-Features
+## Features
 
 🎵 Music Library
 
@@ -206,7 +206,7 @@ This feature helps users understand their current installation and identify a mo
 
 ---
 
-Privacy
+## Privacy
 
 Your data belongs to you.
 
@@ -235,7 +235,7 @@ No Kadex cloud. No centralized user database. No collection of your listening hi
 
 ---
 
-Performance & Architecture
+## Performance & Architecture
 
 Performance is an important part of Kadex Music's development.
 
@@ -277,7 +277,7 @@ Architecture-specific packages avoid including unnecessary libraries, while Univ
 
 ---
 
-Online Integration
+## Online Integration
 
 Kadex Music uses an external YouTube Music integration to provide online music functionality.
 
@@ -297,7 +297,7 @@ Note: Kadex Music is an independent project and is not affiliated with, endorsed
 
 ---
 
-Screenshots
+## Screenshots
 
 <p align="center">
   <img src="screenshots/home.png" alt="Kadex Home" width="45%">
@@ -309,7 +309,7 @@ Screenshots
   <em>Home • Library • Player • Lyrics • Settings</em>
 </p>---
 
-Technology
+## Technology
 
 Technology| Purpose
 Kotlin| Main programming language
@@ -323,7 +323,7 @@ InnerTube| Online service integration
 
 ---
 
-Design Philosophy
+## Design Philosophy
 
 Kadex Music follows four core principles:
 
@@ -336,7 +336,7 @@ The goal is not simply to create another music player, but to provide a complete
 
 ---
 
-Acknowledgements
+## Acknowledgements
 
 Kadex Music builds upon the work of open-source projects, independent developers, and creative inspiration.
 
@@ -350,7 +350,7 @@ Respect and credit belong to the original authors and contributors.
 
 ---
 
-Development
+## Development
 
 Kadex Music is developed using a mobile-first Android development workflow.
 
@@ -362,9 +362,9 @@ From interface design to feature implementation, Kadex continues to evolve throu
   <strong>Designed on a phone. Built from scratch.</strong>
 </p>---
 
-Project Status
+## Project Status
 
-Kadex Music is currently in Alpha development.
+Kadex Music is currently in Beta development.
 
 The project has evolved significantly from its original local-player concept, introducing online integration, account management, redesigned interfaces, advanced lyrics, playlists, listening statistics, and architecture-aware package management.
 
@@ -380,7 +380,7 @@ New features and improvements will continue to be introduced as development prog
 
 ---
 
-License
+## License
 
 Closed-source software.
 
@@ -396,7 +396,7 @@ All rights reserved.
 
 ---
 
-Developer
+## Developer
 
 <p align="center">
   <strong>Korvex</strong><br>
